@@ -1,5 +1,5 @@
 /* Lull offline service worker. Cache-first, falling back to the network. */
-const CACHE = "lull-offline-v2";
+const CACHE = "lull-offline-v3";
 const PRECACHE = [
   "./",
   "./index.html",
